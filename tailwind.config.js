@@ -11,12 +11,32 @@ export default {
     ],
 
     theme: {
-        extend: {
-            fontFamily: {
-                sans: ['Figtree', ...defaultTheme.fontFamily.sans],
-            },
+    extend: {
+        fontFamily: {
+            sans: ['Figtree', ...defaultTheme.fontFamily.sans],
         },
+
+        colors: {
+            background: "var(--background)",
+            foreground: "var(--foreground)",
+            border: "var(--border)",
+            ring: "var(--ring)",
+            primary: "var(--primary)",
+            secondary: "var(--secondary)",
+            muted: "var(--muted)",
+            accent: "var(--accent)",
+            destructive: "var(--destructive)",
+            card: "var(--card)",
+            popover: "var(--popover)",
+        },
+
+        borderRadius: {
+            lg: "var(--radius)",
+            md: "calc(var(--radius) - 2px)",
+            sm: "calc(var(--radius) - 4px)",
+        }
     },
+},
 
     plugins: [forms],
 };
